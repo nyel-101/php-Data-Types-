@@ -7,6 +7,7 @@ A project repository for php-Data-Types-.
 - `.gitignore`
 - `Data_Types.php`
 - `LICENSE`
+- `README.md`
 - `furry/`
 - `fury/`
 
